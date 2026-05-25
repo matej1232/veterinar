@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetCare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h1>PetCare</h1>
+
+    <ul>
+        <li><a href="index.html">Početna</a></li>
+        <li><a href="usluge.html">Usluge</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+</nav>
+
+<header>
+    <div class="overlay">
+        <h2>Briga o vašim ljubimcima na prvom mestu</h2>
+
+        <p>Veterinarske usluge i stručna nega.</p>
+
+        <button id="openForm">Zakaži pregled</button>
+    </div>
+</header>
+
+<div id="sidebar" class="sidebar">
+
+    <span id="closeSidebar">&times;</span>
+
+    <h2>Zakazivanje</h2>
+
+    <form>
+        <input type="text" placeholder="Ime" required>
+        <input type="email" placeholder="Email" required>
+
+        <button type="submit">Pošalji</button>
+    </form>
+
+</div>
+
+<footer>
+    <p>© 2026 PetCare</p>
+</footer>
+
+<script>
+    const openBtn = document.getElementById("openForm");
+const sidebar = document.getElementById("sidebar");
+const closeBtn = document.getElementById("closeSidebar");
+
+openBtn.onclick = function () {
+    sidebar.classList.add("active");
+}
+
+closeBtn.onclick = function () {
+    sidebar.classList.remove("active");
+}
+</script>
+
+</body>
+</html>
